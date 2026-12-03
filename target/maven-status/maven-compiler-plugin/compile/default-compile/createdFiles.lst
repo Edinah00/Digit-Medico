@@ -1,0 +1,7 @@
+service/PatientService.class
+repository/Connexion.class
+config/AppConfig.class
+repository/PatientRepository.class
+service/FichierService.class
+controller/PatientController.class
+model/Patient.class
